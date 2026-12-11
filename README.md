@@ -9,7 +9,7 @@ own Sally account at `https://api.heysally.online/api/v1/mcp`.
   icon. `build-chatgpt-zip.sh` adds the same skills and writes the ZIP OpenAI's portal takes to
   `dist/` (not committed).
 - `.claude-plugin/marketplace.json` lets Claude Code install straight from the public copy of
-  this folder: `/plugin install sally --marketplace app-shore/sally-plugins`.
+  this folder: `/plugin marketplace add app-shore/sally-plugins`, then `/plugin install sally@sally`.
 
 ## Skills
 

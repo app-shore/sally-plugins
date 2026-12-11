@@ -13,7 +13,8 @@ Claude sees your company's data only, with your role, and asks before it changes
 Install in Claude Code:
 
 ```
-/plugin install sally --marketplace app-shore/sally-plugins
+/plugin marketplace add app-shore/sally-plugins
+/plugin install sally@sally
 ```
 
 - What it adds: the Sally connector (your fleet's tools) and five skills that teach the assistant
