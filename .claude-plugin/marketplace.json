@@ -1,0 +1,17 @@
+{
+  "name": "sally",
+  "owner": {
+    "name": "Sally",
+    "email": "support@heysally.online"
+  },
+  "metadata": {
+    "description": "Sally, the AI-native TMS that does the work, for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "sally",
+      "source": "./sally",
+      "description": "Run your trucking fleet from Claude: loads, dispatch, hours of service, invoicing and driver pay, straight from your Sally account."
+    }
+  ]
+}

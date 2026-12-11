@@ -1,0 +1,15 @@
+{
+  "name": "sally",
+  "version": "1.0.0",
+  "description": "Sally is the AI-native TMS that does the work. Book, dispatch, stay compliant, invoice and pay drivers from Claude, straight from your Sally account. Sally runs the whole job. You make the calls.",
+  "author": {
+    "name": "Sally",
+    "email": "support@heysally.online",
+    "url": "https://heysally.online"
+  },
+  "homepage": "https://heysally.online",
+  "license": "UNLICENSED",
+  "keywords": ["trucking", "fleet", "tms", "ai-native tms", "dispatch", "logistics", "invoicing", "driver pay", "hos"],
+  "privacyPolicyUrl": "https://heysally.online/legal/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

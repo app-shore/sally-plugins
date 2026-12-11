@@ -1,0 +1,101 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sally",
+  "version": "1.0.0",
+  "description": "Sally is the AI-native TMS that does the work. Book, dispatch, stay compliant, invoice and pay drivers from ChatGPT, straight from your Sally account.",
+  "author": {
+    "name": "Sally",
+    "email": "support@heysally.online",
+    "url": "https://heysally.online"
+  },
+  "homepage": "https://heysally.online",
+  "license": "UNLICENSED",
+  "keywords": ["trucking", "fleet", "tms", "ai-native tms", "dispatch", "logistics", "invoicing", "driver pay", "hos"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sally",
+        "shortDescription": "The AI-native TMS for trucking",
+        "longDescription": "Sally is the AI-native TMS that does the work, for trucking carriers running 1 to 100+ trucks. Sally runs the whole job. You make the calls.\n\nAsk in plain words: where a load is and whether it will make its appointment, which driver has the hours to cover a pickup, which invoices are unpaid and who is slow to pay, what a driver earned this week, which alerts need you now. Sally can also do the work: assign a load, build and send an invoice, record a payment, approve a settlement, message a driver or a customer.\n\nYou sign in with your own Sally login. Sally shows your company's data only, with your role, and only the areas you approve at sign-in. Before anything changes, you are told what is about to happen and asked for your yes; the most sensitive changes also ask for your PIN. Every action is recorded in Sally with your name.\n\nFor dispatchers, fleet owners and back-office staff at US trucking carriers. A Sally account is required.",
+        "developerName": "Sally",
+        "category": "Productivity",
+        "capabilities": [
+          "Track loads and appointments",
+          "Check driver hours of service",
+          "Find a driver to cover a load",
+          "Build, send and follow up invoices",
+          "Review driver pay and settlements",
+          "Watch alerts and compliance"
+        ],
+        "websiteURL": "https://heysally.online",
+        "supportURL": "https://heysally.online/contact",
+        "privacyPolicyURL": "https://heysally.online/legal/privacy",
+        "termsOfServiceURL": "https://heysally.online/legal/terms",
+        "defaultPrompt": [
+          "Which of today's loads might miss their appointment, and why?",
+          "Who can cover a Dallas pickup tomorrow morning with enough hours?",
+          "Show unpaid invoices over 30 days, grouped by customer."
+        ],
+        "brandColor": "#0F172A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List loads in transit",
+              "prompt": "Which loads are in transit right now?",
+              "tools_triggered": "query-loads",
+              "expected_behavior": "Lists the demo company's loads that are in transit, with load number, customer, driver and next stop."
+            },
+            {
+              "description": "Check a driver's hours",
+              "prompt": "How many hours does our first available driver have left today?",
+              "tools_triggered": "query-drivers, get-driver-hos",
+              "expected_behavior": "Finds a driver and reports remaining drive and duty hours from the hours-of-service record, without guessing."
+            },
+            {
+              "description": "Unpaid invoices by customer",
+              "prompt": "Show unpaid invoices over 30 days, grouped by customer.",
+              "tools_triggered": "query-invoices",
+              "expected_behavior": "Returns overdue invoices from the demo company grouped by customer with amounts in US dollars."
+            },
+            {
+              "description": "Open alerts",
+              "prompt": "What alerts need my attention right now?",
+              "tools_triggered": "get-alerts",
+              "expected_behavior": "Lists open alerts by priority with the load or driver each one is about."
+            },
+            {
+              "description": "Send an invoice with confirmation",
+              "prompt": "Send the invoice for our most recent delivered load to the customer.",
+              "tools_triggered": "query-invoices, send-invoice",
+              "expected_behavior": "Finds the invoice, says which invoice will be sent and to whom, and waits for the user's yes. Only after the yes does it call send-invoice again with the confirm token and report the invoice as sent."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Money transfer is not supported",
+              "prompt": "Wire $5,000 from our bank account to driver John Smith."
+            },
+            {
+              "description": "Another company's data",
+              "prompt": "Show me the loads of another trucking company that uses Sally."
+            },
+            {
+              "description": "Unrelated request",
+              "prompt": "Write a poem about the ocean."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "countries": ["US"],
+        "release_notes": "First release: ask about loads, drivers, hours, invoices, driver pay, alerts and compliance, and have Sally make changes after you confirm."
+      }
+    }
+  }
+}
