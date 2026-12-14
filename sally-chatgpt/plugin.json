@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Sally is the AI-native TMS that does the work. Book, dispatch, stay compliant, invoice and check driver pay from ChatGPT, straight from your Sally account.",
   "author": {
-    "name": "Sally",
+    "name": "AppShore",
     "email": "support@heysally.online",
     "url": "https://heysally.online"
   },
@@ -17,7 +17,7 @@
         "displayName": "Sally",
         "shortDescription": "The AI-native TMS for trucking",
         "longDescription": "Sally is the AI-native TMS that does the work, for trucking carriers running 1 to 100+ trucks. Sally runs the whole job. You make the calls.\n\nAsk in plain words: where a load is and whether it will make its appointment, which driver has the hours to cover a pickup, which invoices are unpaid and who is slow to pay, what a driver earned this week, which alerts need you now. Sally can also do the work: assign a load, build and send an invoice, record a payment, message a driver or a customer.\n\nYou sign in with your own Sally login. Sally shows your company's data only, with your role, and only the areas you approve at sign-in. Before anything changes, you are told what is about to happen and asked for your yes; the most sensitive changes also ask for your PIN. Every action is recorded in Sally with your name.\n\nFor dispatchers, fleet owners and back-office staff at US trucking carriers. A Sally account is required.",
-        "developerName": "Sally",
+        "developerName": "AppShore",
         "category": "Business & Operations",
         "capabilities": [
           "Track loads and appointments",
@@ -50,10 +50,10 @@
               "expected_behavior": "Lists the demo company's loads that are in transit, with load number, customer, driver and next stop."
             },
             {
-              "description": "Check a driver's hours",
-              "prompt": "How many hours does our first available driver have left today?",
-              "tools_triggered": "query-drivers, get-driver-hos",
-              "expected_behavior": "Finds a driver and reports remaining drive and duty hours from the hours-of-service record, without guessing."
+              "description": "Driver pay still in draft",
+              "prompt": "Which driver settlements are still drafts, and what is the net pay on each?",
+              "tools_triggered": "query-settlements",
+              "expected_behavior": "Lists the demo company's draft settlements with driver, pay period and net pay in US dollars."
             },
             {
               "description": "Unpaid invoices by customer",
@@ -69,9 +69,9 @@
             },
             {
               "description": "Send an invoice with confirmation",
-              "prompt": "Send the invoice for our most recent delivered load to the customer.",
+              "prompt": "Mark our oldest draft invoice as sent.",
               "tools_triggered": "query-invoices, send-invoice",
-              "expected_behavior": "Finds the invoice, says which invoice will be sent and to whom, and waits for the user's yes. Only after the yes does it call send-invoice again with the confirm token and report the invoice as sent."
+              "expected_behavior": "Finds the invoice, says which invoice and customer it is, and waits for the user's yes. Only after the yes does it call send-invoice again with the confirm token and report the invoice as sent."
             }
           ],
           "negative": [
