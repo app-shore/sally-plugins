@@ -11,7 +11,32 @@
             "authorizationUrl": "https://api.heysally.online/api/v1/oauth/authorize",
             "tokenUrl": "https://api.heysally.online/api/v1/oauth/token",
             "registrationUrl": "https://api.heysally.online/api/v1/oauth/register",
-            "client": { "mode": "dcr" }
+            "client": { "mode": "dcr" },
+            "defaultScopes": [
+              "fleet:read",
+              "fleet:write",
+              "loads:read",
+              "loads:write",
+              "invoices:read",
+              "invoices:write",
+              "settlements:read",
+              "settlements:write",
+              "customers:read",
+              "customers:write",
+              "billing:read",
+              "billing:write",
+              "shield:read",
+              "shield:write",
+              "documents:read",
+              "documents:write",
+              "alerts:read",
+              "alerts:write",
+              "integrations:read",
+              "integrations:write",
+              "comms:send",
+              "comms:send:bulk",
+              "changelog:read"
+            ]
           }
         }
       }

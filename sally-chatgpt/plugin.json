@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sally",
   "version": "1.0.0",
-  "description": "Sally is the AI-native TMS that does the work. Book, dispatch, stay compliant, invoice and pay drivers from ChatGPT, straight from your Sally account.",
+  "description": "Sally is the AI-native TMS that does the work. Book, dispatch, stay compliant, invoice and check driver pay from ChatGPT, straight from your Sally account.",
   "author": {
     "name": "Sally",
     "email": "support@heysally.online",
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Sally",
         "shortDescription": "The AI-native TMS for trucking",
-        "longDescription": "Sally is the AI-native TMS that does the work, for trucking carriers running 1 to 100+ trucks. Sally runs the whole job. You make the calls.\n\nAsk in plain words: where a load is and whether it will make its appointment, which driver has the hours to cover a pickup, which invoices are unpaid and who is slow to pay, what a driver earned this week, which alerts need you now. Sally can also do the work: assign a load, build and send an invoice, record a payment, approve a settlement, message a driver or a customer.\n\nYou sign in with your own Sally login. Sally shows your company's data only, with your role, and only the areas you approve at sign-in. Before anything changes, you are told what is about to happen and asked for your yes; the most sensitive changes also ask for your PIN. Every action is recorded in Sally with your name.\n\nFor dispatchers, fleet owners and back-office staff at US trucking carriers. A Sally account is required.",
+        "longDescription": "Sally is the AI-native TMS that does the work, for trucking carriers running 1 to 100+ trucks. Sally runs the whole job. You make the calls.\n\nAsk in plain words: where a load is and whether it will make its appointment, which driver has the hours to cover a pickup, which invoices are unpaid and who is slow to pay, what a driver earned this week, which alerts need you now. Sally can also do the work: assign a load, build and send an invoice, record a payment, message a driver or a customer.\n\nYou sign in with your own Sally login. Sally shows your company's data only, with your role, and only the areas you approve at sign-in. Before anything changes, you are told what is about to happen and asked for your yes; the most sensitive changes also ask for your PIN. Every action is recorded in Sally with your name.\n\nFor dispatchers, fleet owners and back-office staff at US trucking carriers. A Sally account is required.",
         "developerName": "Sally",
         "category": "Business & Operations",
         "capabilities": [

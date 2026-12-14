@@ -20,6 +20,7 @@ whether it was delivered inside the pay period before calling it an error.
 
 ## Approving
 
+If `approve-settlement` is not among your tools, tell the person to approve it in Sally, under Pay.
 Approving a settlement is a sensitive change. Say the driver, the period and the net pay, wait
 for a yes, and expect a PIN approval link. Pay is personal: only share a driver's pay with the
 person who asked, and never compare drivers' pay unless they ask for exactly that.

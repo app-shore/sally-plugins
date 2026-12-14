@@ -37,4 +37,5 @@ the customer, the amount and who receives it.
 
 `submit-invoice-to-factor` sends the invoice and its documents to the factoring company;
 `get-factor-payouts` shows what the factor has paid. Never record a customer payment on a
-factored invoice.
+factored invoice. If `submit-invoice-to-factor` is not among your tools, the person sends it from
+the invoice in Sally.
